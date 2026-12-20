@@ -3,14 +3,80 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow">
+
   <title>MOZAIC: An Audio-Video Deepfake Benchmark for Telling What Is Fake</title>
   <meta name="description" content="MOZAIC is a paired audio-video deepfake benchmark: every source clip is released with a real or fake face and a real or fake voice.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="MOZAIC: An Audio-Video Deepfake Benchmark for Telling What Is Fake">
-  <meta property="og:description" content="A paired benchmark: every source clip comes with a real or fake face and a real or fake voice, so a detector\'s score can be traced to the picture or the sound.">
-  <meta property="og:image" content="assets/fig/overview.png">
+  <meta property="og:description" content="A paired benchmark: every source clip comes with a real or fake face and a real or fake voice, so a detector's score can be traced to the picture or the sound.">
+  <meta property="og:image" content="https://vectorinstitute.github.io/mozaic/assets/fig/overview.png">
   <meta name="twitter:card" content="summary_large_image">
+  <!-- MOZAIC: paste inside <head> of the project page (docs/ in github.com/VectorInstitute/mozaic) -->
+
+<link rel="canonical" href="https://vectorinstitute.github.io/mozaic/">
+<meta name="robots" content="index, follow">
+
+<!-- Google Scholar -->
+<meta name="citation_title" content="MOZAIC: An Audio-Video Deepfake Benchmark for Telling What Is Fake">
+<meta name="citation_author" content="Raza, Shaina">
+<meta name="citation_author_institution" content="Vector Institute">
+<meta name="citation_author" content="Hafez, Mohamed">
+<meta name="citation_author_institution" content="Vector Institute">
+<meta name="citation_author" content="Radwan, Ahmed Y.">
+<meta name="citation_author_institution" content="Vector Institute">
+<meta name="citation_author" content="Elgazzar, Khalid">
+<meta name="citation_author_institution" content="Ontario Tech University">
+<meta name="citation_author" content="Hume, Kathryn">
+<meta name="citation_author_institution" content="Vector Institute">
+<meta name="citation_publication_date" content="2026/11">
+<meta name="citation_arxiv_id" content="2611.31301">
+<meta name="citation_pdf_url" content="https://arxiv.org/pdf/2611.31301">
+<meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2611.31301">
+<meta name="citation_keywords" content="audio-video deepfake detection; audio-visual deepfake dataset; multimodal deepfake benchmark; explainable deepfake detection; AI-generated video detection">
+
+<!-- Google Dataset Search -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "MOZAIC: Audio-Video Deepfake Detection Benchmark",
+  "alternateName": ["MOZAIC", "Mozaic", "MOZAIC benchmark", "MOZAIC-Small"],
+  "description": "MOZAIC is a modality-paired audio-video deepfake detection benchmark. It contains 137,745 clips (169.9 hours) from 15,014 VoxCeleb2 source pairs covering 1,000 identities, with identity-disjoint train and test splits. Every source clip is released in all four combinations of real or fake video and real or fake audio (RVRA, RVFA, FVRA, FVFA), plus a vocoded copy of each real voice. It provides 289,587 questions across four tasks: audio-video authenticity, manipulation type, identity verification, and explanation.",
+  "url": "https://vectorinstitute.github.io/mozaic/",
+  "keywords": [
+    "audio-video deepfake detection",
+    "audio-visual deepfake dataset",
+    "multimodal deepfake benchmark",
+    "explainable deepfake detection",
+    "AI-generated video detection",
+    "VoxCeleb2"
+  ],
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "isAccessibleForFree": true,
+  "datePublished": "2026-11",
+  "creator": [
+    { "@type": "Person", "name": "Shaina Raza", "affiliation": { "@type": "Organization", "name": "Vector Institute" } },
+    { "@type": "Person", "name": "Mohamed Hafez", "affiliation": { "@type": "Organization", "name": "Vector Institute" } },
+    { "@type": "Person", "name": "Ahmed Y. Radwan", "affiliation": { "@type": "Organization", "name": "Vector Institute" } },
+    { "@type": "Person", "name": "Khalid Elgazzar", "affiliation": { "@type": "Organization", "name": "Ontario Tech University" } },
+    { "@type": "Person", "name": "Kathryn Hume", "affiliation": { "@type": "Organization", "name": "Vector Institute" } }
+  ],
+  "publisher": { "@type": "Organization", "name": "Vector Institute", "url": "https://vectorinstitute.ai" },
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "video/mp4",
+      "contentUrl": "https://huggingface.co/datasets/vector-institute/Mozaic"
+    }
+  ],
+  "citation": "Raza, S., Hafez, M., Radwan, A. Y., Elgazzar, K., and Hume, K. (2026). MOZAIC: An Audio-Video Deepfake Benchmark for Telling What Is Fake. arXiv:2611.31301.",
+  "sameAs": [
+    "https://huggingface.co/datasets/vector-institute/Mozaic",
+    "https://arxiv.org/abs/2611.31301",
+    "https://github.com/VectorInstitute/mozaic"
+  ]
+}
+</script>
   <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="style.css">
